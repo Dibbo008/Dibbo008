@@ -102,24 +102,25 @@ A JavaFX desktop application for building professional resumes and cover letters
 
 | Project | Stack | Description |
 | :-- | :-- | :-- |
-| [CareerForge-Desktop](https://github.com/Dibbo008/AiZen-Desktop) | Java 21, JavaFX 21, SQLite | Desktop resume and career builder from the same project line as CareerForge. |
+| [AiZen-Desktop](https://github.com/Dibbo008/AiZen-Desktop) | Java 21, JavaFX 21, SQLite | Desktop resume and career builder from the same project line as CareerForge. |
 | [COBRA.C-Game](https://github.com/Dibbo008/COBRA.C-Game) | C | Game written in C. |
 
 ## GitHub Activity
 
 <div align="center">
 
-<a href="https://github.com/Dibbo008?tab=followers"><img src="https://img.shields.io/github/followers/Dibbo008?style=flat-square&label=Followers&labelColor=0f2233&color=38bdf8&logo=github&logoColor=white" alt="Followers"/></a>
-<a href="https://github.com/Dibbo008/CareerForge-Desktop/commits/main"><img src="https://img.shields.io/github/last-commit/Dibbo008/CareerForge-Desktop?style=flat-square&label=CareerForge%20last%20commit&labelColor=0f2233&color=34d399" alt="CareerForge last commit"/></a>
-<a href="https://github.com/Dibbo008/RL-Lunar-Lander-PPO/commits/main"><img src="https://img.shields.io/github/last-commit/Dibbo008/RL-Lunar-Lander-PPO?style=flat-square&label=RL%20Lunar%20Lander%20last%20commit&labelColor=0f2233&color=34d399" alt="RL Lunar Lander last commit"/></a>
-<a href="https://github.com/Dibbo008/EcoSense-Android/commits/main"><img src="https://img.shields.io/github/last-commit/Dibbo008/EcoSense-Android?style=flat-square&label=EcoSense%20last%20commit&labelColor=0f2233&color=34d399" alt="EcoSense last commit"/></a>
+<a href="https://github.com/Dibbo008?tab=followers"><img src="https://img.shields.io/github/followers/Dibbo008?style=flat-square&labelColor=0f2233&color=38bdf8&label=followers&logo=github&logoColor=white" alt="Followers"/></a>
+<a href="https://github.com/Dibbo008?tab=repositories"><img src="https://img.shields.io/badge/repositories-browse%20all-0f2233?style=flat-square&logo=github&logoColor=white" alt="Browse repositories"/></a>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/github/languages/top/Dibbo008/CareerForge-Desktop?style=flat-square&label=CareerForge&labelColor=0f2233&color=f59e0b" alt="CareerForge top language"/>
-<img src="https://img.shields.io/github/languages/top/Dibbo008/RL-Lunar-Lander-PPO?style=flat-square&label=RL%20Lunar%20Lander&labelColor=0f2233&color=f59e0b" alt="RL Lunar Lander top language"/>
-<img src="https://img.shields.io/github/languages/top/Dibbo008/EcoSense-Android?style=flat-square&label=EcoSense&labelColor=0f2233&color=f59e0b" alt="EcoSense top language"/>
-<img src="https://img.shields.io/github/languages/top/Dibbo008/FPGA-Digital-Voting-Machine?style=flat-square&label=FPGA%20Voting%20Machine&labelColor=0f2233&color=f59e0b" alt="FPGA voting machine top language"/>
+| Project | Language | Activity | Latest |
+| :-- | :-: | :-: | :-: |
+| [CareerForge](https://github.com/Dibbo008/CareerForge-Desktop) | <img src="https://img.shields.io/github/languages/top/Dibbo008/CareerForge-Desktop?style=flat-square&labelColor=0f2233&color=f59e0b&label=language" alt="CareerForge language"/> | <img src="https://img.shields.io/github/commit-activity/y/Dibbo008/CareerForge-Desktop?style=flat-square&labelColor=0f2233&color=818cf8&label=commits" alt="CareerForge commits per year"/> | <img src="https://img.shields.io/github/last-commit/Dibbo008/CareerForge-Desktop?style=flat-square&labelColor=0f2233&color=34d399&label=last%20commit" alt="CareerForge last commit"/> |
+| [RL Lunar Lander](https://github.com/Dibbo008/RL-Lunar-Lander-PPO) | <img src="https://img.shields.io/github/languages/top/Dibbo008/RL-Lunar-Lander-PPO?style=flat-square&labelColor=0f2233&color=f59e0b&label=language" alt="RL Lunar Lander language"/> | <img src="https://img.shields.io/github/commit-activity/y/Dibbo008/RL-Lunar-Lander-PPO?style=flat-square&labelColor=0f2233&color=818cf8&label=commits" alt="RL Lunar Lander commits per year"/> | <img src="https://img.shields.io/github/last-commit/Dibbo008/RL-Lunar-Lander-PPO?style=flat-square&labelColor=0f2233&color=34d399&label=last%20commit" alt="RL Lunar Lander last commit"/> |
+| [EcoSense](https://github.com/Dibbo008/EcoSense-Android) | <img src="https://img.shields.io/github/languages/top/Dibbo008/EcoSense-Android?style=flat-square&labelColor=0f2233&color=f59e0b&label=language" alt="EcoSense language"/> | <img src="https://img.shields.io/github/commit-activity/y/Dibbo008/EcoSense-Android?style=flat-square&labelColor=0f2233&color=818cf8&label=commits" alt="EcoSense commits per year"/> | <img src="https://img.shields.io/github/last-commit/Dibbo008/EcoSense-Android?style=flat-square&labelColor=0f2233&color=34d399&label=last%20commit" alt="EcoSense last commit"/> |
+| [FPGA Voting Machine](https://github.com/Dibbo008/FPGA-Digital-Voting-Machine) | <img src="https://img.shields.io/github/languages/top/Dibbo008/FPGA-Digital-Voting-Machine?style=flat-square&labelColor=0f2233&color=f59e0b&label=language" alt="FPGA Voting Machine language"/> | <img src="https://img.shields.io/github/commit-activity/y/Dibbo008/FPGA-Digital-Voting-Machine?style=flat-square&labelColor=0f2233&color=818cf8&label=commits" alt="FPGA Voting Machine commits per year"/> | <img src="https://img.shields.io/github/last-commit/Dibbo008/FPGA-Digital-Voting-Machine?style=flat-square&labelColor=0f2233&color=34d399&label=last%20commit" alt="FPGA Voting Machine last commit"/> |
+| [Zippy](https://github.com/Dibbo008/Zippy-AI-Assistant) | <img src="https://img.shields.io/github/languages/top/Dibbo008/Zippy-AI-Assistant?style=flat-square&labelColor=0f2233&color=f59e0b&label=language" alt="Zippy language"/> | <img src="https://img.shields.io/github/commit-activity/y/Dibbo008/Zippy-AI-Assistant?style=flat-square&labelColor=0f2233&color=818cf8&label=commits" alt="Zippy commits per year"/> | <img src="https://img.shields.io/github/last-commit/Dibbo008/Zippy-AI-Assistant?style=flat-square&labelColor=0f2233&color=34d399&label=last%20commit" alt="Zippy last commit"/> |
 
 </div>
 
