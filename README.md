@@ -102,7 +102,7 @@ A JavaFX desktop application for building professional resumes and cover letters
 
 | Project | Stack | Description |
 | :-- | :-- | :-- |
-| [AiZen-Desktop](https://github.com/Dibbo008/AiZen-Desktop) | Java 21, JavaFX 21, SQLite | Desktop resume and career builder from the same project line as CareerForge. |
+| [CareerForge-Desktop](https://github.com/Dibbo008/AiZen-Desktop) | Java 21, JavaFX 21, SQLite | Desktop resume and career builder from the same project line as CareerForge. |
 | [COBRA.C-Game](https://github.com/Dibbo008/COBRA.C-Game) | C | Game written in C. |
 
 ## GitHub Activity
