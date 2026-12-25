@@ -14,32 +14,27 @@
 
 ## About
 
-Computer Science and Engineering student at **Khulna University of Engineering & Technology (KUET)**. I build across the stack, from digital logic on FPGAs to graph algorithms and numerical methods in C++, and desktop and web applications integrated with the Google Gemini API.
+I am a Computer Science and Engineering student at Khulna University of Engineering & Technology (KUET). I build systems at several levels of the stack: digital logic on FPGAs, graph algorithms and numerical methods in C++, reinforcement learning in Python, and desktop, web and Android applications.
 
-Each repository is a complete, working project built to understand a concept in depth, with the source open to read.
+Each repository is a working project built to understand a concept thoroughly, with the source open to read.
 
-## Selected Work
-
-| Project | Domain | Stack |
-| :-- | :-- | :-- |
-| [**CareerForge**](https://github.com/Dibbo008/CareerForge-Desktop) | Desktop application, AI integration | Java 21, JavaFX, SQLite, Gemini API |
-| [**EcoSense**](https://github.com/Dibbo008/EcoSense-Android) | Android application | Java, Room, Retrofit, Firebase |
-| [**FPGA Digital Voting Machine**](https://github.com/Dibbo008/FPGA-Digital-Voting-Machine) | Digital design | Verilog, Xilinx Artix-7 (Basys 3) |
-| [**28-Bit CPU Design**](https://github.com/Dibbo008/28-BIT-CPU-Design) | Computer architecture | Logisim |
-| [**Numerical Theories**](https://github.com/Dibbo008/Numerical-Theories) | Numerical methods | C++ |
-| [**Advance Algorithms**](https://github.com/Dibbo008/Advance-Algorithms) | Graph algorithms | C++ |
-| [**Zippy AI Assistant**](https://github.com/Dibbo008/Zippy-AI-Assistant) | Web, AI integration | React, Vite, Gemini API |
+| Area | Focus |
+| :-- | :-- |
+| Hardware and Digital Design | FPGA development, custom CPU architecture, Verilog and VHDL |
+| Algorithms and Numerical Methods | Graph algorithms, root finding, linear systems, interpolation, regression, integration |
+| Artificial Intelligence | Reinforcement learning and reward design, AI assistants and chatbots built on the Google Gemini API |
+| Software Development | JavaFX desktop applications, React web applications, Android applications, game programming in C |
 
 ## Technical Stack
 
 | Category | Technologies |
 | :-- | :-- |
 | Languages | ![C](https://img.shields.io/badge/C-0f2233?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-0f2233?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-0f2233?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-0f2233?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-0f2233?style=flat-square&logo=javascript&logoColor=white) ![Verilog](https://img.shields.io/badge/Verilog-0f2233?style=flat-square) ![VHDL](https://img.shields.io/badge/VHDL-0f2233?style=flat-square) |
+| Machine Learning | ![Python](https://img.shields.io/badge/Python-0f2233?style=flat-square&logo=python&logoColor=white) ![Gymnasium](https://img.shields.io/badge/Gymnasium-0f2233?style=flat-square) ![PPO](https://img.shields.io/badge/PPO-0f2233?style=flat-square) ![Gemini](https://img.shields.io/badge/Google_Gemini_API-0f2233?style=flat-square&logo=googlegemini&logoColor=white) |
 | Desktop | ![JavaFX](https://img.shields.io/badge/JavaFX_21-0f2233?style=flat-square) ![Maven](https://img.shields.io/badge/Maven-0f2233?style=flat-square&logo=apachemaven&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-0f2233?style=flat-square&logo=sqlite&logoColor=white) ![Jackson](https://img.shields.io/badge/Jackson-0f2233?style=flat-square) ![PDFBox](https://img.shields.io/badge/Apache_PDFBox-0f2233?style=flat-square) |
-| Mobile | ![Android](https://img.shields.io/badge/Android_Studio-0f2233?style=flat-square&logo=androidstudio&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-0f2233?style=flat-square&logo=firebase&logoColor=white) ![Room](https://img.shields.io/badge/Room-0f2233?style=flat-square) ![Retrofit](https://img.shields.io/badge/Retrofit-0f2233?style=flat-square) |
-| Web | ![React](https://img.shields.io/badge/React-0f2233?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-0f2233?style=flat-square&logo=vite&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-0f2233?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-0f2233?style=flat-square&logo=express&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-0f2233?style=flat-square&logo=netlify&logoColor=white) |
+| Mobile | ![Android](https://img.shields.io/badge/Android-0f2233?style=flat-square&logo=android&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-0f2233?style=flat-square&logo=androidstudio&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-0f2233?style=flat-square&logo=gradle&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-0f2233?style=flat-square&logo=firebase&logoColor=white) |
+| Web | ![React](https://img.shields.io/badge/React-0f2233?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-0f2233?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0f2233?style=flat-square&logo=tailwindcss&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-0f2233?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-0f2233?style=flat-square&logo=express&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-0f2233?style=flat-square&logo=netlify&logoColor=white) |
 | Hardware Tools | ![Vivado](https://img.shields.io/badge/Vivado-0f2233?style=flat-square) ![Quartus](https://img.shields.io/badge/Quartus-0f2233?style=flat-square) ![ModelSim](https://img.shields.io/badge/ModelSim-0f2233?style=flat-square) ![Logisim](https://img.shields.io/badge/Logisim-0f2233?style=flat-square) |
-| AI | ![Gemini](https://img.shields.io/badge/Google_Gemini_API-0f2233?style=flat-square&logo=googlegemini&logoColor=white) |
 
 ## Featured Projects
 
@@ -47,14 +42,14 @@ Each repository is a complete, working project built to understand a concept in 
 
 [Repository](https://github.com/Dibbo008/CareerForge-Desktop) | Java 21, JavaFX 21, SQLite, Jackson, Apache PDFBox, Google Gemini API
 
-A JavaFX desktop application for creating resumes and cover letters, backed by a local SQLite database and enhanced with Google Gemini. If no API key is available or a request fails, it falls back to a local generator, so the application remains fully functional offline. Developed as a university Java coursework project.
+A JavaFX desktop application for building professional resumes and cover letters, backed by a local SQLite database and enhanced with Google Gemini. When no API key is available, or a request fails, it falls back to a local generator, so the whole application works offline.
 
-- Secure user accounts with salted password hashing
-- Resume builder with live preview, Classic and Modern templates, and light and dark themes
+- Secure accounts with salted password hashing
+- Dynamic resume builder with live preview, Classic and Modern templates, and light and dark themes
 - AI-generated summaries and cover letters with automatic offline fallback
-- PDF and JSON export and import, plus a searchable table of saved resumes
-- Role-to-learning-resource wizard using hand-curated resources, with no generated links
-- Interview preparation chart and job application tracker
+- PDF and JSON export and import, and a searchable table of saved resumes
+- Role-to-learning-resource wizard that maps a target role to hand-curated resources, with no generated links
+- Interview preparation chart and a job application tracker
 
 <details>
 <summary>Engineering details</summary>
@@ -71,43 +66,20 @@ A JavaFX desktop application for creating resumes and cover letters, backed by a
 
 </details>
 
-### EcoSense: Android App
+### Machine Learning, Networking and Mobile
 
-[Repository](https://github.com/Dibbo008/EcoSense-Android) | Java, Android Studio, Room, Retrofit, Firebase Authentication, Cloud Firestore
-
-An Android application written in Java that stores environmental logs locally with Room, syncs them to the cloud with Firebase, and works without an account through an offline guest mode.
-
-- Email and password sign-in with Firebase Authentication, and cloud sync through Cloud Firestore
-- Local persistence with Room and a custom ContentProvider
-- History screen built on RecyclerView with DiffUtil, Linear and Grid layouts
-- Background Service, BroadcastReceiver and notifications
-- Retrofit client for remote API calls
-- CSV export of saved logs
-- Linear regression with a custom trend chart view
-
-### FPGA Digital Voting Machine
-
-[Repository](https://github.com/Dibbo008/FPGA-Digital-Voting-Machine) | Verilog, Xilinx Artix-7 (Basys 3)
-
-An electronic voting system implemented in hardware. It authenticates voter IDs, blocks double voting with a per-voter registry, shows live counts, and announces the winner and runner-up when voting ends.
-
-- Button debouncing for reliable input
-- Time-multiplexed 4-digit 7-segment display
-- Inputs: 8 switches (candidate and voter ID) and 3 push buttons (vote, finish, reset); error indication through an LED
-
-### 28-Bit CPU Design
-
-[Repository](https://github.com/Dibbo008/28-BIT-CPU-Design) | Logisim
-
-A custom 28-bit CPU with its own ALU, built as Logisim circuits. The repository includes an architecture write-up (PDF) and program files for ADD, SUB, AND, OR, MUL and DIV.
-
-### Algorithms and Numerical Methods
-
-| Project | Language | Contents |
+| Project | Stack | Description |
 | :-- | :-- | :-- |
-| [Numerical-Theories](https://github.com/Dibbo008/Numerical-Theories) | C++ | **Root finding:** Bisection, False-Position, Newton-Raphson, Secant. **Linear systems:** Gauss Elimination, Gauss-Jordan, LU decomposition, matrix inversion. **Interpolation:** Newton's forward and backward. **Regression:** linear, power, polynomial. **Integration and ODEs:** Simpson's 1/3 and 3/8, Runge-Kutta 4th order. |
-| [Advance-Algorithms](https://github.com/Dibbo008/Advance-Algorithms) | C++ | **Shortest paths:** Dijkstra, Bellman-Ford, Floyd-Warshall, Johnson. **Minimum spanning trees:** Kruskal, Prim. |
-| [Epitrack-DSA](https://github.com/Dibbo008/Epitrack-DSA) | C++ | Data structures and algorithms practice. |
+| [RL-Lunar-Lander-PPO](https://github.com/Dibbo008/RL-Lunar-Lander-PPO) | Python, Gymnasium, PPO | A reinforcement learning agent that learns to land a rocket in LunarLander-v3, built to study how changes to the reward function change what the agent learns. Includes four trained variants (base, fix, hack, time), training, evaluation and reward scripts, and recorded videos of the resulting policies. |
+| [SDN-Network-Sim](https://github.com/Dibbo008/SDN-Network-Sim) | React, React Flow, Vite, Tailwind CSS | A web-based software-defined networking simulator and infrastructure optimizer built on graph algorithms. |
+| [EcoSense-Android](https://github.com/Dibbo008/EcoSense-Android) | Java, Android, Firebase, Gradle | An Android application with Firebase sign-in and cloud sync. Covers core Android components: activities and intents, ListView and RecyclerView with DiffUtil, a background service, a broadcast receiver, a content provider and notifications. |
+
+### Hardware Design
+
+| Project | Description |
+| :-- | :-- |
+| [FPGA-Digital-Voting-Machine](https://github.com/Dibbo008/FPGA-Digital-Voting-Machine) | Electronic voting system in Verilog for the Xilinx Artix-7 (Basys 3). Authenticates voter IDs, blocks double voting with a per-voter registry, shows live counts, and announces the winner and runner-up. Includes button debouncing and a time-multiplexed 4-digit 7-segment display. |
+| [28-BIT-CPU-Design](https://github.com/Dibbo008/28-BIT-CPU-Design) | Custom 28-bit CPU with its own ALU, built as Logisim circuits. Includes an architecture write-up and program files for ADD, SUB, AND, OR, MUL and DIV. |
 
 ### AI and Web Applications
 
@@ -115,15 +87,41 @@ A custom 28-bit CPU with its own ALU, built as Logisim circuits. The repository 
 | :-- | :-- | :-- |
 | [Zippy-AI-Assistant](https://github.com/Dibbo008/Zippy-AI-Assistant) | React, Vite, Gemini API | Dog-themed virtual assistant with voice input through the browser SpeechRecognition API. Deployed on Netlify. |
 | [PiXEE-AI-Bot](https://github.com/Dibbo008/PiXEE-AI-Bot) | React, Vite, Gemini 2.5 Flash | Creative chat companion prototype that accepts image uploads as conversation context. Deployed on Netlify. |
+| [AiZen-AI-RnC](https://github.com/Dibbo008/AiZen-AI-RnC) | JavaScript | AI-driven web application. |
+| [Votebox-EVM](https://github.com/Dibbo008/Votebox-EVM) | JavaScript | Electronic voting machine project for the web. |
 
-## More Repositories
+### Algorithms and Numerical Methods
 
-| Repository | Language | Description |
+| Project | Language | Contents |
 | :-- | :-- | :-- |
-| [AiZen-AI-RnC](https://github.com/Dibbo008/AiZen-AI-RnC) | JavaScript | AI-driven web application |
-| [Votebox-EVM](https://github.com/Dibbo008/Votebox-EVM) | JavaScript | Web-based electronic voting machine |
-| [SDN-Network-Sim](https://github.com/Dibbo008/SDN-Network-Sim) | JavaScript | Software-defined networking simulation |
-| [COBRA.C-Game](https://github.com/Dibbo008/COBRA.C-Game) | C | Game written in C |
+| [Advance-Algorithms](https://github.com/Dibbo008/Advance-Algorithms) | C++ | Shortest paths: Dijkstra, Bellman-Ford, Floyd-Warshall, Johnson. Spanning trees: Kruskal, Prim. |
+| [Numerical-Theories](https://github.com/Dibbo008/Numerical-Theories) | C++ | Root finding (Bisection, False-Position, Newton-Raphson, Secant), linear systems (Gauss Elimination, Gauss-Jordan), LU decomposition, matrix inversion, Newton's interpolation, linear, power and polynomial regression, Simpson's rules, Runge-Kutta 4th order. |
+| [Epitrack-DSA](https://github.com/Dibbo008/Epitrack-DSA) | C++ | Data structures and algorithms practice. |
+
+### Other
+
+| Project | Stack | Description |
+| :-- | :-- | :-- |
+| [AiZen-Desktop](https://github.com/Dibbo008/AiZen-Desktop) | Java 21, JavaFX 21, SQLite | Desktop resume and career builder from the same project line as CareerForge. |
+| [COBRA.C-Game](https://github.com/Dibbo008/COBRA.C-Game) | C | Game written in C. |
+
+## GitHub Activity
+
+<div align="center">
+
+<a href="https://github.com/Dibbo008?tab=followers"><img src="https://img.shields.io/github/followers/Dibbo008?style=flat-square&label=Followers&labelColor=0f2233&color=38bdf8&logo=github&logoColor=white" alt="Followers"/></a>
+<a href="https://github.com/Dibbo008/CareerForge-Desktop/commits/main"><img src="https://img.shields.io/github/last-commit/Dibbo008/CareerForge-Desktop?style=flat-square&label=CareerForge%20last%20commit&labelColor=0f2233&color=34d399" alt="CareerForge last commit"/></a>
+<a href="https://github.com/Dibbo008/RL-Lunar-Lander-PPO/commits/main"><img src="https://img.shields.io/github/last-commit/Dibbo008/RL-Lunar-Lander-PPO?style=flat-square&label=RL%20Lunar%20Lander%20last%20commit&labelColor=0f2233&color=34d399" alt="RL Lunar Lander last commit"/></a>
+<a href="https://github.com/Dibbo008/EcoSense-Android/commits/main"><img src="https://img.shields.io/github/last-commit/Dibbo008/EcoSense-Android?style=flat-square&label=EcoSense%20last%20commit&labelColor=0f2233&color=34d399" alt="EcoSense last commit"/></a>
+
+<br/>
+
+<img src="https://img.shields.io/github/languages/top/Dibbo008/CareerForge-Desktop?style=flat-square&label=CareerForge&labelColor=0f2233&color=f59e0b" alt="CareerForge top language"/>
+<img src="https://img.shields.io/github/languages/top/Dibbo008/RL-Lunar-Lander-PPO?style=flat-square&label=RL%20Lunar%20Lander&labelColor=0f2233&color=f59e0b" alt="RL Lunar Lander top language"/>
+<img src="https://img.shields.io/github/languages/top/Dibbo008/EcoSense-Android?style=flat-square&label=EcoSense&labelColor=0f2233&color=f59e0b" alt="EcoSense top language"/>
+<img src="https://img.shields.io/github/languages/top/Dibbo008/FPGA-Digital-Voting-Machine?style=flat-square&label=FPGA%20Voting%20Machine&labelColor=0f2233&color=f59e0b" alt="FPGA voting machine top language"/>
+
+</div>
 
 ## Education
 
@@ -132,7 +130,8 @@ Khulna University of Engineering & Technology (KUET), Khulna, Bangladesh
 
 ## Research Interests
 
-- Applied machine learning and AI-assisted software
+- Reinforcement learning, reward design and applied machine learning
+- AI-assisted software
 - FPGA-based systems and custom processor architecture
 - Software-defined networking and network simulation
 - Graph algorithms and numerical computation
